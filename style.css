@@ -1,0 +1,102 @@
+/* ============================= */
+/*      WARNA TEMA CHELSEA FC     */
+/* ============================= */
+:root {
+    --chelsea-blue: #034694;
+    --dark-blue: #001f3d;
+    --chelsea-gold: #D4AF37;
+    --white: #ffffff;
+}
+
+/* ============================= */
+/*           GLOBAL STYLE        */
+/* ============================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, var(--chelsea-blue), var(--dark-blue));
+    color: var(--white);
+}
+
+/* Layout */
+header, section, footer {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* ============================= */
+/*         HEADER DECOR          */
+/* ============================= */
+.header-decor {
+    width: 130px;
+    height: 4px;
+    background: linear-gradient(to right, var(--chelsea-gold), var(--white));
+    border-radius: 2px;
+    margin: 10px 0 25px 0;
+}
+
+/* ============================= */
+/*        ANIMASI ELEGAN         */
+/* ============================= */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1.3s ease forwards;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.elegant-glow {
+    text-shadow: 0 0 6px rgba(255,255,255,0.25);
+    animation: glowSoft 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowSoft {
+    0% { text-shadow: 0 0 4px rgba(255,255,255,0.15); }
+    100% { text-shadow: 0 0 12px rgba(255,255,255,0.35); }
+}
+
+/* ============================= */
+/*     PROJECT CARD DESIGN       */
+/* ============================= */
+.project-card {
+    display: block;                 /* PAKSA turun ke baris baru */
+    background: rgba(255, 255, 255, 0.15);
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateX(6px);
+}
+
+
+/* ============================= */
+/*            FOOTER             */
+/* ============================= */
+.footer {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.7;
+    padding-bottom: 40px;
+}
